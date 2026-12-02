@@ -1,0 +1,17 @@
+[package]
+name = "cb-agent-runtime"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Independent CloudBazed agent runtime"
+publish = false
+
+[dependencies]
+axum = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "sync"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+serde_json = "1"
+subtle = "2.6"
